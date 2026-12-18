@@ -11,9 +11,9 @@
 1. Скачать и установить [TLauncher](https://tlauncher.ru/)
 2. Скачать [модпак здесь](https://drive.google.com/file/d/16IDk8fXh2KI3McnCkuDUBc66Fn_8xbRP/view?usp=sharing)
 3. В Тлаунчере выбрать версию Forge OptiFine 1.12.2, установить.<br>
-![launcher_prv](https://github.com/Alkrist/mc_client_setup/blob/main/launcher.png)
-4. В Тлаунчере, зайти в настройки (значок шестерёнки в правом нижнем углу), выделить *минимум 5120Мб памяти*, в идеале больше, но *не больше 10240мб*
-![settings_prv](https://github.com/Alkrist/mc_client_setup/blob/main/settings.png)
+![launcher_prv](https://github.com/Alkrist/mc_client_setup/blob/main/launcher.png)<br>
+4. В Тлаунчере, зайти в настройки (значок шестерёнки в правом нижнем углу), выделить *минимум 5120Мб памяти*, в идеале больше, но *не больше 10240мб*<br>
+![settings_prv](https://github.com/Alkrist/mc_client_setup/blob/main/settings.png)<br>
 5. Зайти в свой аккаунт (официальный или Тлаунчер, не важно)
 6. Установить весь необходимый контент: из скачанного архива взять моды и остальное и закинуть в папку майнкрафта (там для этого есть такой значок папки в ТЛаунчере). Переместите папки *mods*, *config* и *mts_music* туда, подтвердите их слияние в случае если надо. Очень важно, переместить все 3 папки именно в папку майнкрафта (где уже есть папки mods и config если вы сделали всё правильно в пункте 3) <br>
 
